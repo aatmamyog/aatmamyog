@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aatmamyog · Face Yoga with Dr. Mamta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6f2;--surf:#fff;--ink:#1c2740;--mute:#5a6580;--jade:#2d6a5e;--jade2:#e1eee9;--gold:#d9992b;--line:#d5ddd6;--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a2b;--surf:#1a2438;--ink:#eaeef6;--mute:#a1abc2;--jade:#6fc2ad;--jade2:#1f3a40;--gold:#e8b04c;--line:#2d3a55;--on:#0f1a1a;color-scheme:dark}}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:16px;flex-wrap:wrap}
+nav b{font:600 1.15rem Fraunces,serif}
+nav div a{margin-left:20px;text-decoration:none;color:var(--mute);font-weight:500}
+nav div a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--jade);color:var(--on);border:0;border-radius:999px;padding:13px 26px;font:600 1rem Figtree,sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding:40px 0 80px}
+.hero p{font-size:1.15rem;color:var(--mute)}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.face{width:100%;max-width:380px;justify-self:center}
+.face .ring{fill:none;stroke:var(--jade);stroke-width:1.5}
+.face .pt{fill:var(--gold)}
+.face .pulse{transform-origin:center;transform-box:fill-box;animation:p 3.2s ease-in-out infinite}
+@keyframes p{50%{transform:scale(1.7);opacity:.35}}
+@media(prefers-reduced-motion:reduce){.face .pulse{animation:none}html{scroll-behavior:auto}}
+.band{background:var(--jade2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.path{list-style:none;padding:0;margin:0;border-left:2px solid var(--gold)}
+.path li{padding:0 0 22px 22px;position:relative}
+.path li:before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.path b{display:block;font-family:Fraunces,serif;font-size:1.1rem}
+.path span{color:var(--mute)}
+.book{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:28px}
+.book h3{font-size:1.15rem;margin:26px 0 10px}
+.book h3:first-child{margin-top:0}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 16px;font:500 .95rem Figtree,sans-serif;cursor:pointer;text-align:left}
+.chip[aria-pressed="true"]{border-color:var(--jade);background:var(--jade2);box-shadow:inset 0 0 0 1px var(--jade)}
+.chip small{display:block;color:var(--mute);font-weight:400}
+select{font:inherit;padding:9px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input{font:inherit;padding:11px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%;max-width:340px;margin-bottom:8px}
+.sum{margin-top:26px;padding:18px;border-radius:12px;background:var(--jade2);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.sum strong{font:600 1.5rem Fraunces,serif}
+.msg{margin-top:16px;padding:14px 16px;border-radius:12px;border:1.5px dashed var(--gold)}
+.hide{display:none}
+.road{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:32px}
+.road div{border-top:3px solid var(--jade);padding-top:14px}
+.road div:nth-child(2){border-color:var(--gold)}
+.road div:nth-child(3){border-color:var(--ink)}
+.road h3{font-size:1.2rem}
+.road p{color:var(--mute);font-size:.98rem}
+footer{padding:36px 0 48px;color:var(--mute);font-size:.92rem;border-top:1px solid var(--line)}
+@media(max-width:800px){.hero,.two,.road{grid-template-columns:1fr}section{padding:52px 0}.face{max-width:240px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Aatmamyog</b>
+<div><a href="#story">My story</a><a href="#book">Book a session</a><a href="#vision">Vision</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Release tension in your face. Feel it in your whole body.</h1>
+<p>Live one-to-one face yoga sessions online, taught by Dr. Mamta, a practising dentist and certified yoga educator. Work with the jaw, neck and facial muscles that stress quietly tightens every day.</p>
+<div class="acts"><a class="btn" href="#book">Choose a time slot</a><a class="btn ghost" href="#story">Read my story</a></div>
+</div>
+<svg class="face" viewBox="0 0 200 240" role="img" aria-label="Face outline with highlighted muscle points">
+<path class="ring" d="M100 12c-46 0-70 38-70 88 0 62 30 120 70 128 40-8 70-66 70-128 0-50-24-88-70-88z"/>
+<path class="ring" d="M62 96q14-10 28 0M110 96q14-10 28 0M100 108v32q-8 6 0 8M76 172q24 16 48 0" opacity=".7"/>
+<g class="pt"><circle class="pulse" cx="52" cy="140" r="5"/><circle class="pulse" cx="148" cy="140" r="5" style="animation-delay:.6s"/><circle class="pulse" cx="100" cy="68" r="5" style="animation-delay:1.2s"/><circle class="pulse" cx="76" cy="190" r="5" style="animation-delay:1.8s"/><circle class="pulse" cx="124" cy="190" r="5" style="animation-delay:2.4s"/></g>
+</svg>
+</header>
+</div>
+
+<section id="story" class="band"><div class="wrap two">
+<div>
+<h2>From the dental chair to the yoga mat</h2>
+<p>[Replace with your own words.] I spent years as a dentist, watching patients arrive with jaw pain, headaches and clenched faces that no filling could fix. The cause was often stress held in the muscles.</p>
+<p>Studying yoga showed me a gentler path: breath, posture and mindful facial movement. I now teach face yoga that blends what I know of oral and facial anatomy with the yogic tradition.</p>
+<p>My belief is simple. Eastern wisdom and Western science are not rivals. They are two views of the same body.</p>
+</div>
+<ul class="path">
+<li><b>BDS / MDS, Dentistry</b><span>Add your qualifications, years in practice</span></li>
+<li><b>Certified yoga educator</b><span>Add your certification and school</span></li>
+<li><b>Face yoga practice</b><span>Add the number of clients and countries you have taught</span></li>
+<li><b>Today</b><span>Teaching live, worldwide, and building a holistic health community</span></li>
+</ul>
+</div></section>
+
+<section id="book"><div class="wrap">
+<h2>Book your session</h2>
+<p style="color:var(--mute)">Times show in your own time zone. Prices show in your local currency.</p>
+<div class="book" id="bk">
+<h3>1. Session type</h3>
+<div class="row" id="types"></div>
+
+<h3>2. Currency <select id="cur" aria-label="Currency"></select></h3>
+
+<h3>3. Date and time (<span id="tz"></span>)</h3>
+<div class="row" id="days"></div>
+<div class="row" id="slots" style="margin-top:10px"></div>
+
+<h3>4. Your details</h3>
+<input id="nm" placeholder="Full name" autocomplete="name">
+<input id="em" type="email" placeholder="Email for the video link" autocomplete="email">
+
+<h3>5. Pay with</h3>
+<div class="row" id="pay"></div>
+
+<div class="sum"><div><span id="sl">Choose a session, time and payment method</span><br><strong id="pr"></strong></div>
+<button class="btn" id="go" disabled>Confirm and pay</button></div>
+<div class="msg hide" id="out" role="status"></div>
+</div>
+</div></section>
+
+<section id="vision" class="band"><div class="wrap">
+<h2>Where this is going</h2>
+<p>Face yoga is the first step. The goal is a home for whole-person health, where traditions and modern medicine work side by side.</p>
+<div class="road">
+<div><h3>Now: Face yoga</h3><p>Live online sessions for people worldwide, with local pricing and payments.</p></div>
+<div><h3>Next: A practitioner community</h3><p>Yoga teachers, Ayurveda and TCM practitioners, naturopaths, physiotherapists and doctors offering joined-up programmes.</p></div>
+<div><h3>Later: Shared health insight</h3><p>With consent, anonymised wellbeing data shows what helps, shared with research bodies such as WHO to educate the world where East and West meet.</p></div>
+</div>
+</div></section>
+
+<div class="wrap"><footer>© 2026 Aatmamyog · Dr. Mamta · Contact: aatmamyog@gmail.com · Not a substitute for medical advice. Consult your doctor for any health condition.</footer></div>
+
+<script>
+const BASE={USD:1,INR:1,EUR:1,GBP:1}; // placeholder
+const PRICES={INR:{sym:"₹",a:999,b:2499,c:7999},USD:{sym:"$",a:15,b:36,c:115},EUR:{sym:"€",a:14,b:33,c:105},GBP:{sym:"£",a:12,b:29,c:92},AUD:{sym:"A$",a:23,b:55,c:175},CAD:{sym:"C$",a:20,b:48,c:155},AED:{sym:"AED ",a:55,b:132,c:420},SGD:{sym:"S$",a:20,b:48,c:155}};
+const TYPES=[{k:"a",n:"Single session",d:"45 min · one-to-one"},{k:"b",n:"3-session pack",d:"Build a routine"},{k:"c",n:"12-week programme",d:"Weekly sessions + guide"}];
+const HOURS=[["07:00",1.5],["09:30",4],["18:00",12.5],["20:30",15]]; // IST times
+const REGION={"Asia/Kolkata":"INR","Asia/Calcutta":"INR","Europe/London":"GBP","Australia":"AUD","America/Toronto":"CAD","Asia/Dubai":"AED","Asia/Singapore":"SGD"};
+const st={type:null,cur:"USD",slot:null,pay:null};
+const $=i=>document.getElementById(i);
+const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC";
+$("tz").textContent=tz;
+for(const k in REGION){if(tz.startsWith(k)){st.cur=REGION[k];break}}
+if(st.cur==="USD"&&/^Europe\//.test(tz))st.cur="EUR";
+const fmt=n=>PRICES[st.cur].sym+n.toLocaleString();
+function chips(el,items,key,fn){el.innerHTML="";items.forEach(it=>{const b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("aria-pressed",st[key]===it.id);b.innerHTML=it.h;b.onclick=()=>{st[key]=it.id;fn&&fn();render()};el.appendChild(b)})}
+function render(){
+  chips($("types"),TYPES.map(t=>({id:t.k,h:`${t.n}<small>${t.d} · ${fmt(PRICES[st.cur][t.k])}</small>`})),"type");
+  // slots: next 7 days, IST sessions shown in viewer's zone
+  const days=[],now=Date.now();
+  for(let i=1;i<=7;i++){const d=new Date(now+i*864e5);days.push({id:i,h:d.toLocaleDateString(undefined,{weekday:"short",day:"numeric",month:"short"})})}
+  if(!st.day)st.day=1;
+  chips($("days"),days,"day",()=>{st.slot=null});
+  const slots=HOURS.map(([t],j)=>{const base=new Date(now+st.day*864e5);const y=base.toISOString().slice(0,10);
+    const d=new Date(`${y}T${t}:00+05:30`);return{id:j,h:d.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"}),d}});
+  chips($("slots"),slots,"slot");
+  const inr=st.cur==="INR";
+  const pays=[{id:"paypal",h:"PayPal<small>Cards &amp; PayPal balance</small>"},{id:"razorpay",h:"Razorpay<small>Cards, netbanking, wallets</small>"}];
+  if(inr)pays.push({id:"upi",h:"UPI<small>GPay, PhonePe, Paytm</small>"});
+  if(inr===false&&st.pay==="upi")st.pay=null;
+  chips($("pay"),pays,"pay");
+  const ok=st.type&&st.slot!==null&&st.pay;
+  $("go").disabled=!ok;
+  if(ok){const t=TYPES.find(x=>x.k===st.type);$("sl").textContent=`${t.n} · ${slots[st.slot].d.toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})}`;$("pr").textContent=fmt(PRICES[st.cur][st.type])}
+  else{$("sl").textContent="Choose a session, time and payment method";$("pr").textContent=""}
+}
+const sel=$("cur");Object.keys(PRICES).forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c;sel.appendChild(o)});
+sel.value=st.cur;sel.onchange=()=>{st.cur=sel.value;render()};
+$("go").onclick=()=>{
+  if(!$("nm").value.trim()||!/\S+@\S+/.test($("em").value)){$("out").className="msg";$("out").textContent="Enter your name and a valid email so I can send the video link.";return}
+  const m={paypal:"PayPal",razorpay:"Razorpay",upi:"UPI"}[st.pay];
+  $("out").className="msg";
+  $("out").textContent=`Demo only: no money was taken. In the live site, ${m} would open here to charge ${$("pr").textContent}, then a confirmation email with the video link would go to ${$("em").value}.`;
+};
+render();
+</script>
+</body>
+</html>
